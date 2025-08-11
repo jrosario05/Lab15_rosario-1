@@ -1,8 +1,18 @@
+"""
+Joel Rosario
+CVS Reacder and Graphing
+This program can read Cvs files in this case the Fred
+unemployment data. Uses enumerate() to the header, parse dates with datetime, and plots the unemployment data.
+
+"""
+
+
 import csv
 from pathlib import Path
 from datetime import datetime
 
 import matplotlib.pyplot as plt
+
 
 
 
